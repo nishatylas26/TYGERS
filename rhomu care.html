@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="RHOMU CARE COLLEGE SECONDARY SCHOOL Secondary School - Uganda New Lower Secondary Curriculum. Competency-based learning S1-S4 and S5-S6. Admissions open.">
+    <title>RHOMU CARE COLLEGE SECONDARY SCHOOL</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="nisha.css">
+    <link rel="icon" href="logo/BADGE.jfif" type="image/jpeg">
+</head>
+<body>
+
+<!-- scroll progress -->
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="site-header" id="siteHeader">
+
+    <!-- announcement / utility bar -->
+    <div class="topbar" id="topbar">
+        <div class="container d-flex align-items-center justify-content-between gap-3">
+            <div class="topbar-info">
+                <a href="tel:+256700000000"><i class="bi bi-telephone-fill"></i> +256 700 000 000</a>
+                <a href="mailto:rhomucarecollegenamilyango24@gmail.com"><i class="bi bi-envelope-fill"></i> rhomucarecollegenamilyango24@gmail.com</a>
+                <span class="d-none d-md-inline"><i class="bi bi-geo-alt-fill"></i> Namilyango, Mukono, Uganda</span>
+            </div>
+            <div class="topbar-actions">
+                <a href="#" class="topbar-link d-none d-sm-inline">Student Portal</a>
+                <a href="#admissions" class="topbar-link d-none d-sm-inline">Staff Login</a>
+                <div class="topbar-social">
+                    <a href="https://www.facebook.com" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.instagram.com" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.youtube.com" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- main bar -->
+    <nav class="navbar-main" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-row">
+
+                <a class="brand" href="#home">
+                    <span class="brand-mark brand-badge">
+                        <img src="logo/BADGE.jfif" alt="RHOMU CARE COLLEGE SECONDARY SCHOOL logo" width="44" height="44">
+                    </span>
+                    <span class="brand-text">
+                        <strong>RHOMU CARE COLLEGE</strong>
+                        <small>SECONDARY SCHOOL</small>
+                    </span>
+                </a>
+
+                <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navPanel">
+                    <span></span><span></span><span></span>
+                </button>
+
+                <div class="nav-panel" id="navPanel">
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="#home" class="nav-link" data-nav-color="home" aria-current="page">Home</a></li>
+                        <li><a href="#about" class="nav-link" data-nav-color="about">About</a></li>
+                        <li><a href="#curriculum" class="nav-link" data-nav-color="curriculum">Curriculum</a></li>
+                        <li><a href="#subjects" class="nav-link" data-nav-color="subjects">Subjects</a></li>
+                        <li><a href="#admissions" class="nav-link" data-nav-color="admissions">Admissions</a></li>
+                        <li><a href="#faculty" class="nav-link" data-nav-color="faculty">Staff</a></li>
+                        <li><a href="#campus" class="nav-link" data-nav-color="campus">Campus</a></li>
+                        <li><a href="#contact" class="nav-link" data-nav-color="contact">Contact</a></li>
+                    </ul>
+
+                    <div class="nav-tools">
+                        <a href="https://rhomucare.com" class="btn btn-brand btn-apply" target="_blank" rel="noopener">
+                            <i class="bi bi-pencil-square"></i> Apply Now
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+</header>
+
+<!-- mobile drawer backdrop -->
+<div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+
+<main>
+
+<!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+        <div class="hero-slides" id="heroSlides" aria-hidden="true">
+            <img src="school%20images/assemble.png" alt="" class="hero-slide active">
+            <img src="school%20images/agriculture.png" alt="" class="hero-slide">
+            <img src="school%20images/casual%20ware.png" alt="" class="hero-slide">
+            <img src="school%20images/cellrbrating1.png" alt="" class="hero-slide">
+            <img src="school%20images/church%20bulkon.png" alt="" class="hero-slide">
+            <img src="school%20images/gate.png" alt="" class="hero-slide">
+            <img src="school%20images/interactation.png" alt="" class="hero-slide">
+            <img src="school%20images/lab2.png" alt="" class="hero-slide">
+            <img src="school%20images/sport2.png" alt="" class="hero-slide">
+            <img src="school%20images/sports.png" alt="" class="hero-slide">
+            <img src="school%20images/teacher.png" alt="" class="hero-slide">
+            <img src="school%20images/walking%201.png" alt="" class="hero-slide">
+        </div>
+        <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <span class="badge-pill">Est. 2005 &nbsp;|&nbsp; Namilyango, Mukono &nbsp;|&nbsp; Uganda New Lower Secondary Curriculum</span>
+                <marquee behavior="scroll" direction="left" scrollamount="6"><h1 style="display:inline; font-size:clamp(1.6rem,3.5vw,2.6rem); margin:0; color:#000; font-weight:800; text-transform:uppercase; letter-spacing:.02em; white-space:nowrap;">We empower for greater horizons.</h1></marquee>
+                <p class="lead">
+                    RHOMU CARE COLLEGE SECONDARY SCHOOL Secondary School delivers Uganda's New Lower Secondary Curriculum (S1–S4) and
+                    A-Level (S5–S6) — learner-centred, skills-focused, with project work and continuous assessment.
+                </p>
+                <div class="hero-cta">
+                    <a href="#admissions" class="btn btn-brand btn-lg">Apply for S1 2027</a>
+                    <a href="#subjects" class="btn btn-ghost btn-lg">Explore Subjects</a>
+                </div>
+                <ul class="hero-stats">
+                    <li><strong data-count="1200">0</strong><span>Students</span></li>
+                    <li><strong data-count="48">0</strong><span>Teachers</span></li>
+                    <li><strong data-count="94">0</strong><span>% Pass rate</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+<!-- ============ STATS STRIP ============ -->
+<section class="strip">
+    <div class="container strip-inner">
+        <div><strong data-count="70">0</strong><span>Years of teaching</span></div>
+        <div><strong data-count="20">0</strong><span>Subjects offered</span></div>
+        <div><strong data-count="12">0</strong><span>Project themes</span></div>
+        <div><strong data-count="15">0</strong><span>Partner schools</span></div>
+    </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section" id="about">
+    <div class="container">
+        <div class="about-copy reveal" style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <span class="eyebrow">About the school</span>
+            <h2>About Us</h2>
+            <p>
+                RHOMU CARE COLLEGE SECONDARY SCHOOL is a Christian-founded learning institution in Namilyango, Mukono, Uganda, established in 2005. 
+                We provide quality education guided by Christian values, following Uganda's New Lower Secondary Curriculum (S1–S4) and A-Level (S5–S6).
+            </p>
+            <p>
+                We nurture learners academically, morally, spiritually, socially and physically to become responsible, competent and God-fearing citizens. 
+                Through learner-centred teaching, project work, practical skills and continuous assessment, we prepare students for further education and responsible citizenship.
+            </p>
+            <ul class="check-list" style="justify-content: center; flex-wrap: wrap;">
+                <li>Christian values-based education</li>
+                <li>Competency-based curriculum (S1–S6)</li>
+                <li>Practical skills &amp; project work</li>
+            </ul>
+            <a href="#faculty" class="btn btn-outline-brand">Meet the teachers</a>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CURRICULUM ============ -->
+<section class="section section-alt" id="curriculum">
+    <div class="container">
+        <header class="section-head reveal">
+            <span class="eyebrow">Curriculum</span>
+            <h2>Uganda New Lower Secondary Curriculum</span>
+            <p>A competency-based curriculum for Senior One to Senior Four.</p>
+        </header>
+
+        <div class="course-grid">
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-book"></i></div>
+                <h3>O-Level (S1–S4)</h3>
+                <p>Uganda New Lower Secondary Curriculum - competency-based, learner-centred with continuous assessment &amp; project work.</p>
+                <ul><li>UCE at end of S4</li></ul>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-mortarboard"></i></div>
+                <h3>A-Level (S5–S6)</h3>
+                <p>Specialised combinations leading to Uganda Advanced Certificate of Education (UACE).</p>
+                <ul><li>PCB, PCM, BCM, Arts &amp; Commercial</li></ul>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-check2-square"></i></div>
+                <h3>Assessment</h3>
+                <p>Continuous assessment, projects in all learning areas, and end-of-cycle examinations.</p>
+                <ul><li>Formative &amp; Summative</li></ul>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============ SUBJECTS ============ -->
+<section class="section" id="subjects">
+    <div class="container">
+        <header class="section-head reveal">
+            <span class="eyebrow">Learning areas</span>
+            <h2>Subjects we offer</h2>
+            <p>All compulsory and elective subjects of the new curriculum.</p>
+        </header>
+
+        <div class="course-grid">
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-calculator"></i></div>
+                <h3>Mathematics</h3>
+                <p>Numbers, algebra, geometry, statistics and problem-solving for everyday life.</p>
+                <ul><li>Compulsory</li><li>S1–S4</li></ul>
+                <a href="#admissions" class="link-more">Details <i class="bi bi-arrow-right"></i></a>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-file-text"></i></div>
+                <h3>English Language</h3>
+                <p>Reading, writing, speaking, listening and communication skills.</p>
+                <ul><li>Compulsory</li><li>S1–S4</li></ul>
+                <a href="#admissions" class="link-more">Details <i class="bi bi-arrow-right"></i></a>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-flower2"></i></div>
+                <h3>Biology</h3>
+                <p>Living things, cells, genetics, ecology and the human body.</p>
+                <ul><li>Science</li><li>S1–S4</li></ul>
+                <a href="#admissions" class="link-more">Details <i class="bi bi-arrow-right"></i></a>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-flask"></i></div>
+                <h3>Chemistry &amp; Physics</h3>
+                <p>Matter, energy, forces, reactions and scientific inquiry.</p>
+                <ul><li>Science</li><li>S1–S4</li></ul>
+                <a href="#admissions" class="link-more">Details <i class="bi bi-arrow-right"></i></a>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-globe"></i></div>
+                <h3>Geography &amp; History</h3>
+                <p>People, places, environments and Uganda's past and present.</p>
+                <ul><li>Humanities</li><li>S1–S4</li></ul>
+                <a href="#admissions" class="link-more">Details <i class="bi bi-arrow-right"></i></a>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-cpu"></i></div>
+                <h3>ICT &amp; Entrepreneurship</h3>
+                <p>Digital skills, computing and how to start and manage small enterprises.</p>
+                <ul><li>Vocational</li><li>S1–S4</li></ul>
+                <a href="#admissions" class="link-more">Details <i class="bi bi-arrow-right"></i></a>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-palette"></i></div>
+                <h3>Art &amp; Performing Arts</h3>
+                <p>Visual art, music, dance and drama for creative expression.</p>
+                <ul><li>Arts</li><li>S1–S4</li></ul>
+                <a href="#admissions" class="link-more">Details <i class="bi bi-arrow-right"></i></a>
+            </article>
+            <article class="course-card reveal">
+                <div class="course-icon"><i class="bi bi-activity"></i></div>
+                <h3>Physical Education</h3>
+                <p>Fitness, sports, teamwork and healthy living.</p>
+                <ul><li>Practical</li><li>S1–S4</li></ul>
+                <a href="#admissions" class="link-more">Details <i class="bi bi-arrow-right"></i></a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============ O-LEVEL ============ -->
+<section class="section section-alt" id="olevel">
+    <div class="container">
+        <header class="section-head reveal">
+            <span class="eyebrow">O-Level</span>
+            <h2>Senior One to Senior Four</h2>
+            <p>Uganda Certificate of Education (UCE) under the new curriculum.</p>
+        </header>
+        <div class="adm-panel reveal">
+            <div class="adm-copy">
+                <p>Learners study a broad range of learning areas in S1–S3, then sit the Uganda Certificate of Education (UCE) at the end of Senior Four. Assessment combines continuous coursework with final examinations.</p>
+                <ul class="check-list" style="margin-top:1rem;">
+                    <li>Broad curriculum in S1–S3</li>
+                    <li>UCE at end of S4</li>
+                    <li>Continuous assessment throughout</li>
+                </ul>
+            </div>
+            <aside class="adm-side">
+                <h4>Progression</h4>
+                <ul class="dates">
+                    <li><span>S1 entry</span><b>After PLE</b></li>
+                    <li><span>UCE exam</span><b>End of S4</b></li>
+                    <li><span>Next step</span><b>S5 (A-Level)</b></li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<!-- ============ A-LEVEL ============ -->
+<section class="section" id="alevel">
+    <div class="container">
+        <header class="section-head reveal">
+            <span class="eyebrow">A-Level</span>
+            <h2>Senior Five to Senior Six</h2>
+            <p>Uganda Advanced Certificate of Education (UACE).</p>
+        </header>
+        <div class="adm-panel reveal">
+            <div class="adm-copy">
+                <p>After UCE, learners join S5–S6 for specialised subject combinations leading to the Uganda Advanced Certificate of Education (UACE) and university entry.</p>
+                <ul class="check-list" style="margin-top:1rem;">
+                    <li>3 principal subjects + subsidiary</li>
+                    <li>General Paper &amp; sub-ICT</li>
+                    <li>UACE at end of S6</li>
+                </ul>
+            </div>
+            <aside class="adm-side">
+                <h4>Combinations</h4>
+                <ul class="dates">
+                    <li><span>Sciences</span><b>PCB, PCM, BCM</b></li>
+                    <li><span>Arts</span><b>HED, GEO, LIT</b></li>
+                    <li><span>Commercial</span><b>ENT, ICT, MEA</b></li>
+                </ul>
+            </aside>
+        </div>
+    </div>
+</section>
+
+<!-- ============ ADMISSIONS ============ -->
+    <section class="section" id="admissions">
+        <div class="container">
+            <header class="section-head reveal">
+                <span class="eyebrow">Admissions</span>
+                <h2>Admissions Information</h2>
+            </header>
+
+            <div class="adm-content reveal">
+                <p>Admissions open for S1–S4 (Uganda New Lower Secondary Curriculum) and S5–S6 (A-Level). Subject to availability.</p>
+
+                <h3>Requirements</h3>
+                <ul>
+                    <li>Completed application/admission form</li>
+                    <li>Previous school report/academic records</li>
+                    <li>Transfer letter (if applicable)</li>
+                    <li>Birth certificate or ID</li>
+                    <li>Passport-sized photos (if requested)</li>
+                </ul>
+
+                <h3>Procedure</h3>
+                <ol>
+                    <li><strong>Enquire</strong> – Contact administration for openings, fees &amp; deadlines.</li>
+                    <li><strong>Get form</strong> – Obtain the official admission form.</li>
+                    <li><strong>Apply</strong> – Submit completed form with required documents.</li>
+                    <li><strong>Review &amp; register</strong> – Follow school instructions for registration if offered a place.</li>
+                </ol>
+
+                <p>Confirm current openings, fees, deadlines, uniform &amp; rules with the school administration.</p>
+
+                <div class="adm-actions">
+                    <a href="tel:+256700000000" class="btn btn-brand">Call now</a>
+                    <a href="mailto:rhomucarecollegenamilyango24@gmail.com" class="btn btn-outline-brand">Email us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ============ FACULTY ============ -->
+<section class="section section-alt" id="faculty">
+    <div class="container">
+        <header class="section-head reveal">
+            <span class="eyebrow">Our people</span>
+            <h2>Leadership &amp; Teaching Staff</h2>
+            <p>Stock holders, administration and teaching staff.</p>
+        </header>
+        <div class="faculty-grid">
+            <!-- Stock Holders -->
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="MM">MM</div>
+                <h4>Mr. Muwumba Moses</h4>
+                <p>Stock Holder</p>
+                <span class="tag">Board</span>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="MR">MR</div>
+                <h4>Mrs. Muwumba Rhonah</h4>
+                <p>Stock Holder</p>
+                <span class="tag">Board</span>
+            </div>
+            <!-- Administration -->
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="SJ">SJ</div>
+                <h4>Mr. Ssewamala Jimmy Success</h4>
+                <p>Head Teacher</p>
+                <span class="tag">Administration</span>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="LK">LK</div>
+                <h4>Mrs. Lugaire Kenneth</h4>
+                <p>Duty Headteacher</p>
+                <span class="tag">Administration</span>
+            </div>
+            <!-- Teaching Staff -->
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="NS">NS</div>
+                <h4>Nakivumbi Shamilah</h4>
+                <p>ICT Teacher</p>
+                <span class="tag">Teaching Staff</span>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="MI">MI</div>
+                <h4>Mukisa Isaac</h4>
+                <p>Math Teacher</p>
+                <span class="tag">Teaching Staff</span>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="NP">NP</div>
+                <h4>Mr. Nabugede Patricia</h4>
+                <p>Art Teacher</p>
+                <span class="tag">Teaching Staff</span>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="KS">KS</div>
+                <h4>Kisakye Sarah</h4>
+                <p>CRE Teacher</p>
+                <span class="tag">Teaching Staff</span>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="NJ">NJ</div>
+                <h4>Nandudu Jackline</h4>
+                <p>English Teacher</p>
+                <span class="tag">Teaching Staff</span>
+            </div>
+            <div class="faculty-card reveal">
+                <div class="avatar" data-initials="KJ">KJ</div>
+                <h4>Kakomo Jamil</h4>
+                <p>Agric Teacher</p>
+                <span class="tag">Teaching Staff</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CAMPUS ============ -->
+<section class="section" id="campus">
+    <div class="container">
+        <header class="section-head reveal">
+            <span class="eyebrow">Campus life</span>
+            <h2>Where you will learn</h2>
+        </header>
+        <div class="campus-grid">
+            <div class="campus-card reveal">
+                <img src="building%20blocks.png" alt="Classroom blocks" style="width:100%;height:200px;object-fit:cover;">
+                <div style="padding:1rem 1.4rem 0;">
+                    <i class="bi bi-buildings"></i>
+                    <h4>Classroom Blocks</h4>
+                    <p>Learner-friendly classrooms for the new curriculum.</p>
+                </div>
+            </div>
+            <div class="campus-card reveal">
+                <img src="school%20images/lab2.png" alt="Science Laboratory" style="width:100%;height:200px;object-fit:cover;">
+                <div style="padding:1rem 1.4rem 0;">
+                    <i class="bi bi-flask"></i>
+                    <h4>Science Laboratory</h4>
+                    <p>Equipped for Biology, Chemistry and Physics practicals.</p>
+                </div>
+            </div>
+            <div class="campus-card reveal">
+                <img src="ict%20resource%20center%20image.jfif" alt="ICT Resource Centre" style="width:100%;height:200px;object-fit:cover;">
+                <div style="padding:1rem 1.4rem 0;">
+                    <i class="bi bi-cpu"></i>
+                    <h4>ICT Resource Centre</h4>
+                    <p>Computers and internet for digital-skills learning.</p>
+                </div>
+            </div>
+            <div class="campus-card reveal">
+                <img src="dining%20hall%20image.jfif" alt="Dining Hall" style="width:100%;height:200px;object-fit:cover;">
+                <div style="padding:1rem 1.4rem 0;">
+                    <i class="bi bi-cup-hot"></i>
+                    <h4>Dining Hall</h4>
+                    <p>Subsidised meals for day and boarding students.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CLUBS ============ -->
+<section class="section section-alt" id="clubs">
+    <div class="container">
+        <header class="section-head reveal">
+            <span class="eyebrow">Co-curricular</span>
+            <h2>School Clubs</h2>
+            <p>Every learner belongs to at least one club for leadership, talent and service.</p>
+        </header>
+        <div class="club-links">
+            <a href="https://www.google.com" class="club-link-item reveal">
+                <div class="club-link-icon"><i class="bi bi-book"></i></div>
+                <div class="club-link-content">
+                    <h4>Scripture Union</h4>
+                    <p>Christian fellowship, worship & moral guidance - builds faith and godly character</p>
+                </div>
+                <i class="bi bi-chevron-right club-link-arrow"></i>
+            </a>
+            <a href="https://www.google.com" class="club-link-item reveal">
+                <div class="club-link-icon"><i class="bi bi-peace"></i></div>
+                <div class="club-link-content">
+                    <h4>Peace Club</h4>
+                    <p>Promotes conflict resolution and harmony - teaches tolerance and peaceful coexistence</p>
+                </div>
+                <i class="bi bi-chevron-right club-link-arrow"></i>
+            </a>
+            <a href="https://www.google.com" class="club-link-item reveal">
+                <div class="club-link-icon"><i class="bi bi-people"></i></div>
+                <div class="club-link-content">
+                    <h4>Interact Club</h4>
+                    <p>Community service & leadership - instils compassion and civic responsibility</p>
+                </div>
+                <i class="bi bi-chevron-right club-link-arrow"></i>
+            </a>
+            <a href="https://www.google.com" class="club-link-item reveal">
+                <div class="club-link-icon"><i class="bi bi-cup-hot"></i></div>
+                <div class="club-link-content">
+                    <h4>Bakery Club</h4>
+                    <p>Practical baking & entrepreneurship - builds self-reliance and income skills</p>
+                </div>
+                <i class="bi bi-chevron-right club-link-arrow"></i>
+            </a>
+            <a href="https://www.google.com" class="club-link-item reveal">
+                <div class="club-link-icon"><i class="bi bi-lightbulb"></i></div>
+                <div class="club-link-content">
+                    <h4>Educate Club</h4>
+                    <p>Peer tutoring & literacy - promotes academic excellence through knowledge sharing</p>
+                </div>
+                <i class="bi bi-chevron-right club-link-arrow"></i>
+            </a>
+            <a href="https://www.google.com" class="club-link-item reveal">
+                <div class="club-link-icon"><i class="bi bi-mic"></i></div>
+                <div class="club-link-content">
+                    <h4>Debate Club</h4>
+                    <p>Public speaking & critical thinking - builds confidence and persuasive communication</p>
+                </div>
+                <i class="bi bi-chevron-right club-link-arrow"></i>
+            </a>
+        </div>
+    </div>
+</section>
+<section class="section section-alt" id="news">
+    <div class="container">
+        <header class="section-head reveal">
+            <span class="eyebrow">Notice board</span>
+            <h2>News &amp; events</h2>
+        </header>
+        <div class="news-grid">
+            <article class="news-card reveal">
+                <span class="news-date"><b>18</b>Oct</span>
+                <div>
+                    <h4>New curriculum teacher training workshop</h4>
+                    <p>Two-day workshop on competency-based assessment for all teaching staff.</p>
+                    <a href="#" class="link-more">Read more <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="news-card reveal">
+                <span class="news-date"><b>02</b>Nov</span>
+                <div>
+                    <h4>S1 applications for 2027 now open</h4>
+                    <p>First-round applications are now open until 30 January 2027.</p>
+                    <a href="#" class="link-more">Read more <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="news-card reveal">
+                <span class="news-date"><b>21</b>Sep</span>
+                <div>
+                    <h4>Term One project exhibition</h4>
+                    <p>Learners showcase project work from all learning areas. Parents welcome.</p>
+                    <a href="#" class="link-more">Read more <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="cta">
+    <div class="container cta-inner reveal">
+        <div>
+            <h2>Ready to enrol?</h2>
+            <p>Join Uganda's new competency-based curriculum today.</p>
+        </div>
+        <div class="cta-actions">
+            <a href="tel:+256700000000" class="btn btn-light btn-lg"><i class="bi bi-telephone-fill"></i> Call now</a>
+            <a href="mailto:rhomucarecollegenamilyango24@gmail.com" class="btn btn-outline-light btn-lg"><i class="bi bi-envelope-fill"></i> Email us</a>
+            <a href="https://wa.me/256780470383" target="_blank" rel="noopener" class="btn btn-success btn-lg" style="position:relative;">
+                <i class="bi bi-whatsapp" style="color:#25D366;"></i> Chat for any inquiry
+                <span class="online-dot"></span>
+            </a>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer" id="contact">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="brand footer-brand">
+                    <span class="brand-mark brand-badge">
+                        <img src="logo/BADGE.jfif" alt="RHOMU CARE COLLEGE SECONDARY SCHOOL logo" width="34" height="34">
+                    </span>
+                    <span class="brand-text"><strong style="color:#000000;">RHOMU CARE COLLEGE</strong><small style="color:#000000;">SECONDARY SCHOOL</small></span>
+                </div>
+                <p class="footer-blurb">Uganda New Lower Secondary Curriculum in Namilyango, Mukono — since 2005.</p>
+            </div>
+            <div>
+                <h5>Levels</h5>
+                <ul>
+                    <li>O-Level (S1–S4)</li>
+                    <li>A-Level (S5–S6)</li>
+                    <li>New Curriculum</li>
+                    <li>UCE &amp; UACE</li>
+                </ul>
+            </div>
+            <div>
+                <h5>Quick links</h5>
+                <ul>
+                    <li><a href="#admissions">Admissions</a></li>
+                    <li><a href="#curriculum">Curriculum</a></li>
+                    <li><a href="#subjects">Subjects</a></li>
+                    <li><a href="#news">News</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5><i class="bi bi-telephone-fill" style="margin-right:0.3rem;"></i> CONTACT</h5>
+                <ul class="footer-contact">
+                    <li><i class="bi bi-geo-alt"></i> Namilyango, Mukono, Uganda</li>
+                    <li><i class="bi bi-telephone"></i> +256 700 000 000</li>
+                    <li><i class="bi bi-envelope"></i> <a href="mailto:rhomucarecollegenamilyango24@gmail.com">rhomucarecollegenamilyango24@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="marquee">
+                <span>DESIGNED BY THE PROGRAMMERS OF RHOMU CARE COLLEGE &nbsp;&nbsp;&nbsp; &copy; 2026 RHOMU CARE COLLEGE SECONDARY SCHOOL. All rights reserved. &nbsp;&nbsp;&nbsp;</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/256780470383" class="floating-wa" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+    <span class="wa-text">Chat on WhatsApp</span>
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
